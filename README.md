@@ -1,18 +1,18 @@
-# JustStreamIt - Interface Web de Films
+# JustStreamIt - Interface web de films
 
-#### Description du Projet:  
-**JustStreamIt** est une interface web développée dans le cadre d'une formation en développement front-end (**Projet #6 OpenClassroom**).  
+#### Description du projet :  
+**JustStreamIt** est une interface web développée dans le cadre de la formation Développeur d'application Python (**Projet #6 OpenClassrooms**).  
 Cette application permet aux utilisateurs de découvrir et explorer une vaste collection de films grâce à une interface responsive.
 L'objectif principal était de créer une vitrine de films attractive qui présente les contenus les mieux notés selon différentes catégories, tout en offrant une expérience utilisateur fluide sur tous types d'appareils.
 
 ## Responsive Design
 L'interface s'adapte intelligemment à différentes tailles d'écran :
 
-Version Mobile : Affichage de 2 films par section avec possibilité de voir les 4 autres  
-Version Tablette : Présentation de 4 films visibles avec 2 films masqués  
-Version Ordinateur : Affichage complet des 6 films par catégorie
+Version mobile : Affichage de 2 films par section avec possibilité de voir les 4 autres  
+Version tablette : Présentation de 4 films visibles avec 2 films masqués  
+Version ordinateur : Affichage complet des 6 films par catégorie
 
-## Technologies Utilisées
+## Technologies utilisées
 
 HTML5 : Structure sémantique et accessible  
 CSS3 : Styles personnalisés avec approche mobile-first  
@@ -28,7 +28,7 @@ API REST : Communication avec OCMovies-API via fetch()
 
 ---
 
-## 🚀 Comment Démarrer le Projet
+## 🚀 Comment démarrer le projet
 
 JustStreamIt utilise une **API backend séparée** (OCMovies-API) pour récupérer les données des films. L'API doit être clonée dans le dossier JustStreamIt et démarrée en parallèle.
 
@@ -47,7 +47,7 @@ JustStreamIt/
 
 ---
 
-### Étape 1 : Installer l'API Backend (OCMovies-API)
+### Étape 1 : Installer l'API backend (OCMovies-API)
 
 #### 1.1 Cloner l'API dans le dossier JustStreamIt
 
@@ -93,16 +93,20 @@ Testez en accédant à [http://localhost:8000/api/v1/titles](http://localhost:80
 ⚠️ **Important :** Gardez ce terminal ouvert avec le serveur en cours d'exécution.
 
 
+### Étape 2 : Ouvrir le site
+
+Ouvrez `index.html` dans votre navigateur.
+
 🎉 **C'est prêt !** Les films devraient se charger automatiquement.
 
 ---
 
-## 📂 Structure du Projet
+## 📂 Structure du projet
 
 ```
 JustStreamIt/
 ├── index.html          # Page principale
-├── scripts.js          # Logique JavaScript (API calls, affichage)
+├── scripts.js          # Logique JavaScript (appels à l'API, affichage)
 ├── custom.css          # Styles personnalisés et responsive
 ├── favicon.png         # Icône du site
 ├── logo.png            # Logo JustStreamIt
@@ -127,7 +131,7 @@ Si vous devez changer cette URL (autre port, déploiement distant), modifiez cet
 
 ## 🐛 Dépannage
 
-### ❌ Erreur : "Failed to fetch"
+### ❌ Erreur : « Failed to fetch »
 
 **Cause :** L'API n'est pas démarrée.
 
@@ -136,29 +140,29 @@ Si vous devez changer cette URL (autre port, déploiement distant), modifiez cet
 ### ❌ Aucun film ne s'affiche
 
 **Solutions :**
-1. Ouvrez la console navigateur (F12)
-2. Vérifiez l'onglet "Network" pour voir les requêtes
+1. Ouvrez la console du navigateur (F12)
+2. Vérifiez l'onglet « Network » pour voir les requêtes
 3. Testez manuellement l'API : http://localhost:8000/api/v1/titles
 
 ### ℹ️ Images manquantes
 
-Les posters sont fournis par l'API. Si une image manque, un placeholder gris apparaît automatiquement.
+Les posters sont fournis par l'API. Si une image manque, une image de remplacement grise apparaît automatiquement.
 
 ---
 
 ## 📖 Utilisation
 
-1. **Chargement initial** : Le meilleur film, films les mieux notés, Mystery et Fantasy s'affichent
+1. **Chargement initial** : Le meilleur film, les films les mieux notés, Mystery et Fantasy s'affichent
 2. **Détails d'un film** : Cliquez sur un film pour voir ses informations complètes
-3. **Voir plus** : Cliquez sur "Voir plus" pour charger des films supplémentaires
-4. **Catégorie personnalisée** : Sélectionnez un genre dans "Autres" et cliquez sur "Charger"
+3. **Voir plus** : Cliquez sur « Voir plus » pour charger des films supplémentaires
+4. **Catégorie personnalisée** : Sélectionnez un genre dans « Autres » et cliquez sur « Charger »
 
 ---
 
-## 📝 Contraintes Techniques Respectées
+## 📝 Contraintes techniques respectées
 
 - Standards W3C (HTML sémantique)
 - CSS moderne (Grid, Flexbox, media queries)
 - JavaScript ES6+ (async/await, fetch API)
-- Approche Mobile-First
+- Approche mobile-first
 - Accessibilité (alt, ARIA)
